@@ -56,7 +56,24 @@ td.left {
     text-align: left;
 }
 
+td.right {
+    text-align: right;
+}
 
+td.vertical img {
+    vertical-align: middle;
+}
+
+
+tr.coach {
+	font-weight: bold;
+}
+
+tr.ncsu {
+	font-weight: bold;
+	background-color: #FF0000;
+	color: white;
+}
 
 .roster {
     table-layout: fixed;
